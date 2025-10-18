@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> To-Do List App</title>
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+<!-- 🔥 Matrix background -->
+  <canvas id="matrixBackground"></canvas>
+
+  <div class="container">
+    <h1>👨‍💻 1337 To-Do Hub</h1>
+    <p class="subtitle">Stay organized like a true peer learner</p>
+
+    <div class="input-area">
+      <input type="text" id="taskInput" placeholder="Add a new task..." />
+      <button id="addBtn">Add</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="footer">
+      <button id="clearCompleted">Clear Completed</button>
+      <span id="taskCount">0 tasks</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="matrix.js"></script> <!-- 🔥 Add matrix animation script -->
+<div class="container">
+   <div class="todo-app">
+    <h2>To-Do List <img src="imgs/icon.png"></h2>
+    <div class="row">
+        <input type="text" id="input-box" placeholder="Ajouter une tâche">
+        <button onclick="ajouterTache()">Ajouter</button>
+    </div>
+        <ul id="list-container">
+            <!-- <li class="checked">Tache 1</li>
+            <li>Tache 2</li>
+            <li>Tache 3</li> -->
+        </ul>
+        <div class="buttons">
+        <button id="all-btn">All</button>
+        <button id="encours-btn">Encours</button>
+        <button id="termine-btn">Términé</button>
+        </div>
+
+</div>
+<script src="script.js"></script>  
+</body>
+</html>
